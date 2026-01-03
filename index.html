@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COLDFIRE</title>
+
+  <style>
+    :root {
+      --orange: #ff8c1a;
+      --dark-orange: #e67600;
+      --white: #ffffff;
+      --light-gray: #f5f5f5;
+      --text: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 2px solid var(--light-gray);
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    /* 🔥 TITLE UPGRADE */
+    header h1 {
+      font-size: 3.4rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #ff9f3f, #ff7a00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 1.5px;
+      text-shadow: 0 0 25px rgba(255, 140, 26, 0.35);
+    }
+
+    header p {
+      margin-top: 14px;
+      font-size: 1.15rem;
+      color: #555;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #444;
+      margin-bottom: 24px;
+    }
+
+    /* 🔥 BUTTON GLOW */
+    .btn {
+      background: linear-gradient(135deg, var(--orange), var(--dark-orange));
+      color: white;
+      padding: 15px 32px;
+      border-radius: 10px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(255,140,26,0.45);
+      transition: all 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 45px rgba(255,140,26,0.6);
+    }
+
+    .card {
+      background: var(--light-gray);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 15px 40px rgba(255,140,26,0.12);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .stat {
+      background: white;
+      border-radius: 14px;
+      padding: 28px;
+      text-align: center;
+      border: 1px solid var(--light-gray);
+      box-shadow: 0 10px 25px rgba(255,140,26,0.12);
+    }
+
+    .stat h3 {
+      font-size: 2rem;
+      color: var(--orange);
+      margin-bottom: 8px;
+    }
+
+    /* EXPERIENCE */
+    #experience {
+      margin-top: 80px;
+      display: none;
+    }
+
+    #experience.active {
+      display: block;
+    }
+
+    #experience h2 {
+      font-size: 2.4rem;
+      margin-bottom: 24px;
+    }
+
+    .experience-item {
+      background: white;
+      border-left: 6px solid var(--orange);
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(255,140,26,0.15);
+      margin-bottom: 20px;
+    }
+
+    .experience-item a {
+      color: var(--orange);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .experience-item a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 100px;
+      padding: 32px 24px;
+      text-align: center;
+      background: var(--light-gray);
+      color: #666;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Coldfire</h1>
+  <p>Professional Minecraft Server Developer</p>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div>
+      <h2>Building High-Quality Minecraft Servers</h2>
+      <p>
+        I specialize in creating, managing, and optimizing Minecraft servers with a strong focus on performance,
+        gameplay balance, and community growth.
+      </p>
+      <button class="btn" onclick="toggleExperience()">View My Experience</button>
+    </div>
+
+    <div class="card">
+      <h3>Why Choose Me?</h3>
+      <p>
+        ✔ Clean & optimized setups<br>
+        ✔ Custom plugins & configs<br>
+        ✔ Performance focused<br>
+        ✔ Community-driven design
+      </p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <h3>2+ Years</h3>
+      <p>Minecraft Experience</p>
+    </div>
+    <div class="stat">
+      <h3>1,000+</h3>
+      <p>YouTube Subs</p>
+    </div>
+    <div class="stat">
+      <h3>150+</h3>
+      <p>TikTok Followers</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>My Experience</h2>
+
+    <div class="experience-item">
+      <h3>🔥 Server Ownership</h3>
+      <p>
+        • 1 year owner of <strong>LegendSMP</strong><br>
+        • Currently owner of <strong>ToastySMP</strong>
+      </p>
+    </div>
+
+    <div class="experience-item">
+      <h3>🛠 Development Experience</h3>
+      <p>
+        Worked on <strong>8+ Minecraft servers</strong>, including SMP and competitive PvP setups.
+      </p>
+    </div>
+
+    <div class="experience-item">
+      <h3>🌐 ToastySMP</h3>
+      <p>
+        Discord: <a href="https://discord.gg/Rz253EswzN" target="_blank">discord.gg/Rz253EswzN</a><br>
+        Store: <a href="https://toastysmp.tebex.io/" target="_blank">toastysmp.tebex.io</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Coldfire · Minecraft Server Development
+</footer>
+
+<script>
+  function toggleExperience() {
+    const section = document.getElementById("experience");
+    section.classList.toggle("active");
+    section.scrollIntoView({ behavior: "smooth" });
+  }
+</script>
+
+</body>
+</html>
